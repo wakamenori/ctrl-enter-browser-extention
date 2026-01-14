@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Ctrl+Enter Sender (Custom)",
+  "version": "0.1.0",
+  "description": "ChatGPT/Gemini/NotebookLM/ClaudeでEnter改行・Ctrl+Enter送信",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content/common.js", "content/chatgpt.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content/common.js", "content/gemini.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://notebooklm.google.com/*"],
+      "js": ["content/common.js", "content/notebooklm.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content/common.js", "content/claude.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
